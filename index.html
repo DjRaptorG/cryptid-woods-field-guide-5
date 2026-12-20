@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptid Woods Field Guide | Amy</title>
+  <meta name="description" content="Amy's field guide to the longleaf pine woods behind Port Gulf Hollow. Trail cam logs, trunk notes, and things that go bump at night.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="top">
+    <p class="kicker">PORT GULF HOLLOW // FIELD NOTES // VOL. 1</p>
+    <h1 class="title">CRYPTID WOODS<span class="blink">_</span></h1>
+    <p class="lede">Hi, it's me, Amy. I walk the longleaf woods behind the Hollow with a notebook, a flashlight, and my yellow hat. This is what I've logged so far. Mostly trunks. Some wind. Zero monsters, so far.</p>
+    <nav class="jump">
+      <a href="#log">Trail Cam Log</a>
+      <a href="#trunks">Trunk Tap Test</a>
+      <a href="#night">Night Sounds</a>
+      <a href="#sky">Sky Count</a>
+      <a href="#guide">Creature Guide</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="log" class="card">
+      <h2>Trail Cam Log</h2>
+      <p>Frames from the camera I strapped to a pine behind the Goatman trestle path. I review them every morning with coffee and a small sense of dread that never pays off.</p>
+      <div class="cam-grid" id="camGrid"></div>
+      <p class="note" id="camNote">Tap a frame to read the note.</p>
+    </section>
+
+    <section id="trunks" class="card">
+      <h2>Trunk Tap Test</h2>
+      <p>Hollow trunks are a classic sign of a hiding spot, or at least of a very confused tree. I knock on each one and write down the sound. Tap a trunk to hear what I heard.</p>
+      <div class="trunk-row" id="trunkRow"></div>
+      <p class="note" id="trunkNote">Pick a trunk.</p>
+      <h3>Tally</h3>
+      <div class="tally">
+        <div><span id="hollowCount">0</span><small>ring hollow</small></div>
+        <div><span id="solidCount">0</span><small>sound solid</small></div>
+      </div>
+    </section>
+
+    <section id="night" class="card">
+      <h2>Night Sounds</h2>
+      <p>Notes from the crowns after dark. Press play on the logged clips to remember what the wind was doing.</p>
+      <ul class="sound-list" id="soundList"></ul>
+    </section>
+
+    <section id="sky" class="card">
+      <h2>Sky Count</h2>
+      <p>Meteors counted from the clearing, one hour, lying on a cold blanket. I counted until my neck gave up.</p>
+      <div class="meter"><div class="meter-fill" id="meterFill"></div></div>
+      <p class="note"><span id="meteorCount">0</span> meteors counted. Ground temperature: <span id="groundTemp">cold</span>. Pine crowns: settling.</p>
+      <button class="btn" id="countBtn">+1 meteor</button>
+      <button class="btn ghost" id="resetBtn">reset</button>
+    </section>
+
+    <section id="guide" class="card">
+      <h2>Creature Guide</h2>
+      <p>Nothing has been confirmed in these woods. These are the candidates I'm keeping an eye on.</p>
+      <div class="guide-list">
+        <details>
+          <summary>The Goatman (Pope Lick style)</summary>
+          <p>A half-goat, half-man said to walk the trestle over the creek. Folklore says a goat-herder fell from the trestle and a legend grew from it. I don't go out on the trestle. I'm not brave, I'm just sensible.</p>
+        </details>
+        <details>
+          <summary>The red-eyed winged thing</summary>
+          <p>Seen in the tops of the trees at night, with two red eyes that don't blink. Our town's version of a Mothman. So far it has only watched me, which is rude but polite about it.</p>
+        </details>
+        <details>
+          <summary>Skunk Ape</summary>
+          <p>A tall, hairy, foul-smelling primate of the Florida swamps and their edges. My nose is ready. My courage is in progress.</p>
+        </details>
+        <details>
+          <summary>A note on Wampus Cat</summary>
+          <p>The Wampus Cat comes from Cherokee stories, and those are living traditions with deep meaning. I don't treat it as a monster to hunt or a joke. If I ever write more about it, I'll listen to the people who carry those stories first.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Cryptid Woods Field Guide, made by Amy in the workshop.</p>
+    <p>Find me at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+    <p class="tiny">B-Side Radio, Static on the Pier, every night. Sand dollars welcome.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
